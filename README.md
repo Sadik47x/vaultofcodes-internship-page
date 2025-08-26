@@ -27,7 +27,7 @@ To redesign a basic internship page into a creative and interactive webpage that
 🚀 Live Demo
 
 👉 View Project
- (replace with GitHub Pages link)
+https://sadik47x.github.io/vaultofcodes-internship-page/
 
 📷 Preview
 
@@ -49,4 +49,4 @@ Sadik Mondal
 
 GitHub: https://github.com/Sadik47x
 
-LinkedIn: linkedin.com/in/sadik-mondal
+LinkedIn: https://linkedin.com/in/sadik-mondal
